@@ -1,6 +1,8 @@
+import { useNavigate } from "react-router-dom";
 import "./styles.css";
 
-export default function LandingPage({ navigate }) {
+export default function LandingPage() {
+  const navigate = useNavigate();
   return (
     <div className="screen landing-screen">
 
@@ -18,14 +20,14 @@ export default function LandingPage({ navigate }) {
         <div className="landing-btns">
           <button
             className="btn-purple"
-            onClick={() => navigate("register")}
+            onClick={() => navigate("/register")}
           >
             Create Account
           </button>
 
           <button
             className="btn-ghost-purple"
-            onClick={() => navigate("login")}
+            onClick={() => navigate("/login")}
           >
             Already Registered? Login
           </button>

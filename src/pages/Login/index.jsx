@@ -1,7 +1,9 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "./styles.css";
 
-export default function LoginPage({ navigate }) {
+export default function LoginPage() {
+  const navigate = useNavigate();
   const [email, setEmail] = useState("");
   const [password, setPassword] = useState("");
 
@@ -9,9 +11,13 @@ export default function LoginPage({ navigate }) {
 
   function handleLogin() {
     if (!isFilled) return;
-    navigate("account", {
-      name: "Marry Doe",
-      email: email,
+    navigate("/account", {
+      state: {
+        userData: {
+          name: "Marry Doe",
+          email: email,
+        }
+      }
     });
   }
 

@@ -1,7 +1,9 @@
 import { useState } from "react";
+import { useNavigate } from "react-router-dom";
 import "./styles.css";
 
-export default function RegisterPage({ navigate }) {
+export default function RegisterPage() {
+  const navigate = useNavigate();
   const [form, setForm] = useState({
     fullName: "",
     phone: "",
@@ -23,7 +25,7 @@ export default function RegisterPage({ navigate }) {
   function handleCreate() {
     const newErrors = {};
     const emailRegex = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
-    const phoneRegex = /^\d{10}$/; // Requires exactly 10 digits (ignoring spaces/dashes)
+    const phoneRegex = /^\d{10}$/;
 
     if (!form.fullName.trim()) newErrors.fullName = "this field is required";
 
@@ -47,9 +49,13 @@ export default function RegisterPage({ navigate }) {
       return;
     }
 
-    navigate("account", {
-      name: form.fullName,
-      email: form.email,
+    navigate("/account", {
+      state: {
+        userData: {
+          name: form.fullName,
+          email: form.email,
+        }
+      }
     });
   }
 

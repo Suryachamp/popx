@@ -1,9 +1,13 @@
+import { useLocation, useNavigate } from "react-router-dom";
 import "./styles.css";
 
 
 const AVATAR_URL = "https://i.pravatar.cc/150?img=47";
 
-export default function AccountPage({ userData, navigate }) {
+export default function AccountPage() {
+  const location = useLocation();
+  const navigate = useNavigate();
+  const userData = location.state?.userData;
   const name  = userData?.name  || "Marry Doe";
   const email = userData?.email || "Marry@Gmail.Com";
 
@@ -16,7 +20,7 @@ export default function AccountPage({ userData, navigate }) {
         <h2 className="account-heading">Account Settings</h2>
         <svg
           className="home-icon"
-          onClick={() => navigate && navigate("landing")}
+          onClick={() => navigate("/")}
           width="28"
           height="28"
           viewBox="0 0 24 24"
