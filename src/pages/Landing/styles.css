@@ -1,0 +1,18 @@
+.landing-screen {
+  justify-content: flex-end;
+}
+
+.landing-hero {
+  flex: 1;
+}
+
+.landing-content {
+  padding: 0 30px 50px 30px;
+}
+
+.landing-btns {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  margin-top: 30px;
+}

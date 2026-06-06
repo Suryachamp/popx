@@ -1,0 +1,198 @@
+@import url('https://fonts.googleapis.com/css2?family=Rubik:wght@400;500;600&display=swap');
+
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+:root {
+
+  --purple: #6C25FF;
+  --purple-btn-secondary: rgba(108, 37, 255, 0.30);
+  --purple-label: #6C2SFF;
+  --text-dark: #1D2226;
+  --text-placeholder: #919191;
+  --text-muted: #DD4A3D;
+  --label-purple: #6C25FF;
+  --label-alt: #DD4A3D;
+  --disabled-btn: #CBCBCB;
+  --bg-screen: #F7F8F9;
+  --white: #FFFFFF;
+  --border-input: #CBCBCB;
+  --dashed-color: #CBCBCB;
+  --text-body: #1D2226;
+  --register-purple: #642AF5; 
+
+
+  --font: 'Rubik', sans-serif;
+
+
+  --screen-w: 375px;
+  --screen-h: 812px;
+}
+
+body {
+  font-family: var(--font);
+  height: 100vh;
+  margin: 0;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+
+.phone-shell {
+  width: var(--screen-w);
+  height: var(--screen-h);
+  background: var(--bg-screen);
+  overflow: hidden;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+}
+
+
+.screen {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background: var(--bg-screen);
+  overflow-y: auto;
+}
+
+
+
+.title-28 {
+  font-family: var(--font);
+  font-weight: 500;
+  font-size: 28px;
+  color: var(--text-dark);
+  line-height: 1.2;
+}
+
+
+.subtitle {
+  font-family: var(--font);
+  font-weight: 400;
+  font-size: 18px;
+  color: var(--text-dark);
+  line-height: 26px;
+  margin-top: 10px;
+  opacity: 0.6;
+}
+
+.asterisk {
+  color: var(--text-muted);
+}
+
+
+.btn-purple {
+  width: 100%;
+  padding: 14px 0;
+  background: var(--purple);
+  color: #ffffff;
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 0.1px;
+  transition: opacity 0.15s ease;
+}
+
+.btn-purple:hover {
+  opacity: 0.88;
+}
+
+.btn-purple:active {
+  opacity: 0.78;
+}
+
+.btn-ghost-purple {
+  width: 100%;
+  padding: 14px 0;
+  background: rgba(108, 37, 255, 0.30);
+  color: var(--text-dark);
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  letter-spacing: 0.1px;
+  transition: background 0.15s ease;
+}
+
+.btn-ghost-purple:hover {
+  background: rgba(108, 37, 255, 0.40);
+}
+
+.btn-disabled {
+  width: 100%;
+  padding: 14px 0;
+  background: var(--disabled-btn);
+  color: #ffffff;
+  font-family: var(--font);
+  font-size: 16px;
+  font-weight: 500;
+  border: none;
+  border-radius: 6px;
+  cursor: not-allowed;
+}
+
+
+.input-group {
+  position: relative;
+  margin-bottom: 20px;
+}
+
+.input-group .floating-label {
+  position: absolute;
+  top: -7px;
+  left: 10px;
+  font-family: var(--font);
+  font-size: 13px;
+  font-weight: 400;
+  color: var(--label-purple);
+  background: var(--bg-screen);
+  padding: 0 4px;
+  pointer-events: none;
+  z-index: 1;
+  line-height: 1;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 13px 12px;
+  font-family: var(--font);
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--text-dark);
+  background: var(--bg-screen);
+  border: 1px solid var(--border-input);
+  border-radius: 6px;
+  outline: none;
+  transition: border-color 0.18s;
+}
+
+.input-group input::placeholder {
+  color: var(--text-placeholder);
+  font-size: 14px;
+}
+
+.input-group input:focus {
+  border-color: var(--purple);
+}
+
+
+.dashed-sep {
+  border: none;
+  border-top: 1px dashed var(--dashed-color);
+  margin: 0;
+}

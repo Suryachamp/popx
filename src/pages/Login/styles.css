@@ -1,0 +1,15 @@
+.login-screen {
+  justify-content: flex-start;
+}
+
+.login-content {
+  padding: 44px 35px 32px 35px;
+}
+
+.login-form {
+  margin-top: 34px;
+}
+
+.login-btn {
+  margin-top: 4px;
+}

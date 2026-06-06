@@ -1,0 +1,122 @@
+.account-screen {
+  justify-content: flex-start;
+  background: #F7F8F9;
+}
+
+
+.account-header {
+  background: #FFFFFF;
+  padding: 45px 24px 20px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0px 3px 6px #00000007;
+  border-left: 1px solid #F7F8F9;
+  border-top: 1px solid #F7F8F9;
+  border-bottom: 1px solid #F7F8F9;
+}
+
+.home-icon {
+  color: #1D2226;
+  cursor: pointer;
+  transition: opacity 0.15s ease;
+}
+
+.home-icon:active {
+  opacity: 0.7;
+}
+
+
+.account-heading {
+  font-family: 'Rubik', sans-serif;
+  font-size: 18px;
+  font-weight: 400;
+  color: #1D2226;
+}
+
+
+.account-profile-block {
+  background: #F7F8F9;
+  padding: 20px 24px 16px 24px;
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+
+.avatar-container {
+  position: relative;
+  flex-shrink: 0;
+  width: 72px;
+  height: 72px;
+}
+
+.avatar-photo {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  object-fit: cover;
+  display: block;
+}
+
+
+.avatar-badge {
+  position: absolute;
+  bottom: 1px;
+  right: 1px;
+  width: 22px;
+  height: 22px;
+  background: #6C25FF;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 2px solid #FFFFFF;
+  cursor: pointer;
+}
+
+
+.profile-text {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+
+.profile-name {
+  font-family: 'Rubik', sans-serif;
+  font-size: 15px;
+  font-weight: 500;
+  color: #1D2226;
+  line-height: 1;
+}
+
+
+.profile-email {
+  font-family: 'Rubik', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #1D2226;
+  line-height: 1;
+}
+
+
+.account-bio {
+  background: #F7F8F9;
+  padding: 0 24px 18px 24px;
+}
+
+
+.bio-text {
+  font-family: 'Rubik', sans-serif;
+  font-size: 14px;
+  font-weight: 400;
+  color: #1D2226;
+  line-height: 1.65;
+}
+
+
+.account-body {
+  flex: 1;
+  background: #F7F8F9;
+}
